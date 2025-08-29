@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>My Portfolio</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+        <style>
+            .my-header {
+                text-align: center;
+                background-color: #180e08;
+                position: sticky;
+                top: -5.5%;
+                padding: 0.5%;
+                box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+                text-shadow: 3px 3px rgb(0, 0, 0);    
+                z-index: 2;
+            }
+            
+            body {
+                background-image: url("header-background.png");
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-attachment: fixed;
+                background-position: center top;
+                overflow-x: hidden;
+                background-color: #180e08;
+            }
+
+            h1 {
+                color: rgb(193, 164, 127);
+                font-family: 'Arial Narrow Bold';
+                font-style: italic;
+            }
+
+            .btn-group {
+                justify-content: center;
+            }
+
+            .my-button {
+                padding-right: 20%;
+                padding-left: 20%;
+                padding-top: 1.5%;
+                padding-bottom: 1.5%; 
+                color: rgb(193, 164, 127);
+                font-weight: bold;
+                white-space: nowrap;
+                font-size: larger;
+            }
+
+            .my-button:hover {
+                color: white;
+                background-color: #422818;
+            }
+
+            .my-space {
+                min-height: 100%;
+                padding-top: 9%;
+                padding-bottom: 9%;
+            }
+
+            .my-panel {
+                background: rgb(193, 164, 127);
+                box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+                border-radius: 6px;
+            }
+
+            html {
+                scroll-behavior: smooth;
+            }
+
+            h2 {
+                font-weight: bold;
+            }
+
+            .my-section {
+                background-color: #180e08;
+                box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+            }
+
+            .bg-image {
+                background-image: url("TitleScreen_TheLastVegetable.png");
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-attachment: fixed;
+                background-position: center top;
+                position: relative;
+                min-height: 100%;
+                opacity: 70%;
+                z-index: -10;
+            }
+
+            .my-projects {
+                margin-left: 6%;
+                margin-right: 6%;
+            }
+
+            .btn-primary {
+                color: rgb(193, 164, 127);
+                background-color: #422818;
+                border-style: none;
+                box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5)
+            }
+
+            .btn-primary:hover {
+                background-color: rgb(193, 164, 127);
+                border-style: none;
+            }
+
+            .card {
+                box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+                z-index: 1;
+                background-color: #180e08;
+            }
+
+            .card-title {
+                color:  rgb(193, 164, 127);
+            }
+
+            p {
+                color:  rgb(193, 164, 127);
+            }
+
+            .modal-content {
+                background-color: #180e08;
+            }
+            
+        </style>
+    </head>
+    <body>
+    <!--Navigation Bar-->
+        <div class="my-header">
+            <h1>IAZELLE'S PORTFOLIO</h1>
+            <div class="btn-group" role="group">
+                <button type="button" class ="btn my-button" id="scrollToAbout">ABOUT ME</button>
+                <button type="button" class ="btn my-button" id="scrollToProject">PROJECTS</button>
+                <button type="button" class ="btn my-button" id="scrollToContact">CONTACT ME</button>
+            </div>
+        </div>
+
+        <div class="my-space"></div>
+
+    <!--Welcome Text-->
+        <div>
+            <h1 style="font-weight: bold; text-align: center; font-size: 100px; text-shadow: 3px 3px rgb(0, 0, 0); "><u>WELCOME!</u></h1>
+        </div>
+        <div class="my-space"></div>
+
+    <!--About Me-->
+        <div class="my-section">
+            <div class="container">
+                <div class="container my-panel" style="min-height:40vh" id="targetAbout">
+                    <h2>ABOUT ME</h2>
+                    <div class="row">
+                        <div style="text-align: center;">
+                            <h4 style="font-family: arial narrow bold; font-style: italic; font-weight: bold;">Greetings! I am Iazelle Leiana R. Ferrer.</h4>
+                            <br>
+                            <div class="row">
+                                <div class="col-sm-8">
+                                    <br>
+                                    <ul style="text-align: left;">
+                                        <li>Currently studying BS in Entertainment and Multimedia Computing in De La Salle Lipa</li>
+                                        <li>Hobbies: Gaming, Video Editing, Sound Design, Doodling</li>
+                                    </ul>
+                                    <br>
+                                    <h2 style="text-align: left; padding-left: 1%; font-size: large; border-style: solid;">Expertise</h2>
+                                    <ul style="text-align: left; border-style: dashed;">
+                                        <li>Knows basic HTML, CSS, and C++</li>
+                                        <li>Game Development: Unity, Construct 2</li>
+                                        <li>Animation: 2D, 3D</li>
+                                    </ul>
+                                </div>
+                                <div class="col-sm-4" style="padding-left: 5%; padding-right: 5%;">
+                                    <img src="Ferrer, Iazelle Leiana_2x2.png" class="img-fluid" height="250px" width="250px" style="box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5); border-radius: 25px;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="my-space bg-image"></div>
+
+    <!--Projects-->
+        <div class="my-section" id="changeColor">
+            <div class="container">
+                <div class="container my-panel" style="min-height:40vh" id="targetProject">
+                    <h2>PROJECTS</h2>
+                    <div class="row my-projects">
+                        <div class="col-12 col-md-4 d-flex justify-content-center" style="padding-bottom: 5%;">
+                            <!--Card 1-->
+                            <div class="card" style="width: 19rem;">
+                                <img src="Animation.gif" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title" type="button" id="changeColorAssets">The Last Vegetable: Assets</h5>
+                                    <p>Prin2D Graded Works containing the Idle, Walk, and Run animation.</p>
+                                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalAssets">More details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4 d-flex justify-content-center" style="padding-bottom: 5%;">
+                            <!--Card 2-->
+                            <div class="card" style="width: 19rem;">
+                                <img src="TheLastVegetable_Game.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title" type="button" id="changeColorGame">The Last Vegetable: Game</h5>
+                                    <p>Intgdev Finals; a game where you play as Brolie to save your sister.</p>
+                                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalGame">More details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4 d-flex justify-content-center" style="padding-bottom: 5%;">
+                            <!--Card 3-->
+                            <div class="card" style="width: 19rem;">
+                                <img src="TheLastVegetable_Trailer.gif" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title" type="button" id="changeColorAnimatic">The Last Vegetable: Animatic</h5>
+                                    <p>Prin2D Finals that acts as the game trailer for The Last Vegetable.</p>
+                                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalAnimatic">More details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <!--Modal1-->
+        <div class="modal fade" id="modalAssets" tabindex="-1" aria-labelledby="modalAssetsLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="modalAssetsLabel">The Last Vegetable: Assets</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body" style="overflow-x: hidden;">
+                        <p>Prin2D Graded Works containing the Idle, Walk, and Run animation.</p>
+                        <img src="Animation.gif" height="100%" width="100%">
+                        <img src="Animation2.gif" height="100%" width="100%">
+                        <img src="Animation3.gif" height="100%" width="100%">
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+    <!--Modal2-->
+        <div class="modal fade" id="modalGame" tabindex="-1" aria-labelledby="modalGameLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="modalGameLabel">The Last Vegetable: Game</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body" style="overflow-x: hidden;">
+                        <p>Intgdev Finals; a game where you play as Brolie to save your sister.</p>
+                        <p>The Last Vegetable is a game created by the following:</p>
+                        <ul style="color: rgb(193, 164, 127);">
+                            <li>Clark Aloysius De Leon - Group Leader, Developer, Sounds</li>
+                            <li>Juan Antonio Miguel Paña - Main Developer, Compiler</li>
+                            <li>Lian Ji Mulle - Developer, Enemy Code</li>
+                            <li>Earl Nasch Resurreccion - Level Designer</li>
+                            <li>Jonathan Andre Bonus - Level Designer</li>
+                            <li style="font-weight: bold;">Iazelle Leiana Ferrer - Asset Maker, Character Designer, Debugger</li>
+                        </ul>
+                        <a href="https://thelastvegetable.netlify.app/" target="_blank">The Last Vegetable: Game</a>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <!--Modal3-->
+        <div class="modal fade" id="modalAnimatic" tabindex="-1" aria-labelledby="modalAnimaticLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="modalAnimaticLabel">The Last Vegetable: Animatic</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body" style="overflow-x: hidden;">
+                        <p>Prin2D Finals that acts as the game trailer for The Last Vegetable.</p>
+                        <video controls style="width: 100%; height: 100%;">
+                            <source src="TheLastVegetable_animatic trailer.mov">
+                        </video>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="my-space bg-image"></div>
+
+    <!--Contact Me-->
+        <div class="my-section">
+            <div class="container">
+                <div class="container my-panel" style="height:40vh" id="targetContact">
+                    <h2>CONTACT ME</h2>
+                    <br>
+                    <div class="row">
+                        <div class="col">
+                            <form class="row g-3">
+                                <div class="mb-3 row">
+                                    <label for="exampleFormControlInput2" class="col-sm-2 col-form-label" style="font-weight: bold;">Name</label>
+                                    <div class="col-sm-10">
+                                        <input type="text" class="form-control" id="exampleFormControlInput2" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3 row">
+                                    <label for="exampleFormControlInput1" class="col-sm-2 col-form-label" style="font-weight: bold;">Email address</label>
+                                    <div class="col-sm-10">
+                                        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3 row">
+                                    <label for="exampleFormControlTextarea1" class="col-sm-2 col-form-label" style="font-weight: bold;">Message</label>
+                                    <div class="col-sm-10">
+                                        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                                    </div>
+                                </div>
+                                <div class="col-12 d-flex">
+                                    <button type="submit" class="btn btn-primary mb-3" style="margin-left: auto; margin-right: 5%;">Submit</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="my-space d-flex justify-content-center"><a href="#" class="btn btn-primary" style="font-weight: bold; font-size: larger;">^ GO TO TOP ^</a></div>
+
+        
+
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js" integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK" crossorigin="anonymous"></script>
+    </body>
+</html>
+
+<!--JS code for Scroll To buttons-->
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+    const scrollToAboutBtn = document.getElementById('scrollToAbout');
+    const scrollToProjectBtn = document.getElementById('scrollToProject');
+    const scrollToContactBtn = document.getElementById('scrollToContact');
+
+    const targetAbout = document.getElementById('targetAbout');
+    const targetProject = document.getElementById('targetProject');
+    const targetContact = document.getElementById('targetContact');
+
+    if (scrollToAboutBtn && targetAbout) {
+        scrollToAboutBtn.addEventListener('click', () => {
+            targetAbout.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+    }
+
+    if (scrollToProjectBtn && targetProject) {
+        scrollToProjectBtn.addEventListener('click', () => {
+            targetProject.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+    }
+
+    if (scrollToContactBtn && targetContact) {
+        scrollToContactBtn.addEventListener('click', () => {
+            targetContact.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+    }
+    
+    const changeColorAssets = document.getElementById('changeColorAssets');
+    const changeColorGame = document.getElementById('changeColorGame');
+    const changeColorAnimatic = document.getElementById('changeColorAnimatic');
+
+    const changeColor = document.getElementById('changeColor');
+
+    if (changeColorAssets && changeColor) {
+        changeColorAssets.addEventListener('click', () => {
+            changeColor.style.backgroundColor = '#422818';
+        });
+    }
+
+    if (changeColorGame && changeColor) {
+        changeColorGame.addEventListener('click', () => {
+            changeColor.style.backgroundColor = '#573824';
+        });
+    }
+
+    if (changeColorAnimatic && changeColor) {
+        changeColorAnimatic.addEventListener('click', () => {
+            changeColor.style.backgroundColor = '#684730';
+        });
+    }
+
+        //Alert Submission
+        document.querySelector("form").addEventListener("submit",function(e) {
+            e.preventDefault();
+            alert("Submitted!");
+            this.reset();
+        });
+
+});
+
+</script>

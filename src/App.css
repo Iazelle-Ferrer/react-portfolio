@@ -1,0 +1,147 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.my-header {
+  text-align: center;
+  background-color: #180e08;
+  position: sticky;
+  top: -5.5%;
+  padding: 0.5%;
+  box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+  text-shadow: 3px 3px rgb(0, 0, 0);    
+  z-index: 2;
+  border-radius: 20px;
+}
+            
+body {
+  background-image: url("/pictures/header-background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center top;
+  overflow-x: hidden;
+  background-color: #180e08;
+}
+
+h1 {
+  color: rgb(193, 164, 127) !important;
+  font-family: 'Arial Narrow Bold';
+  font-style: italic;
+}
+
+.btn-group {
+  justify-content: center;
+}
+.my-button {
+  padding-right: 20% !important;
+  padding-left: 20% !important;
+  padding-top: 1.5% !important;
+  padding-bottom: 1.5% !important; 
+  color: rgb(193, 164, 127) !important;
+  font-weight: bold !important;
+  white-space: nowrap !important;
+  font-size: larger !important;
+}
+
+.my-button:hover {
+  color: white !important;
+  background-color: #422818 !important;
+}
+
+.my-space {
+  min-height: 100%;
+  padding-top: 12%;
+  padding-bottom: 12%;
+}
+
+.my-panel {
+  background: rgb(193, 164, 127);
+  box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h2 {
+  font-weight: bold !important;
+  text-align: left;
+}
+
+.my-section {
+  background-color: #180e08;
+  box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+  padding-top: 1%;
+  padding-bottom: 1%;
+  border-radius: 10px;
+}
+
+.bg-image {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center top;
+  position: relative;
+  min-height: 100%;
+  opacity: 70%;
+  z-index: -10;
+  border-radius: 10px;
+}
+
+.bg-asset {
+  background-image: url("/videos/Animation.gif");
+}
+
+.bg-game {
+  background-image: url("/pictures/TitleScreen_TheLastVegetable.png");
+}
+
+.bg-animatic {
+  background-image: url("/pictures/TheLastVegetable_Trailer.gif");
+}
+
+.my-projects {
+  margin-left: 6%;
+  margin-right: 6%;
+}
+
+.btn-primary {
+  color: rgb(193, 164, 127) !important;
+  background-color: #422818 !important;
+  border-style: none !important;
+  box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5) !important
+}
+
+.btn-primary:hover {
+  background-color: rgb(193, 164, 127);
+  border-style: none;
+}
+
+.card {
+  box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+  z-index: 1;
+  background-color: #180e08 !important;
+}
+
+.card-title {
+  color:  rgb(193, 164, 127) !important;
+  text-align: left;
+}
+
+p {
+  color:  rgb(193, 164, 127);
+  text-align: left;
+}
+
+.modal-content {
+  background-color: #180e08 !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
